@@ -1,0 +1,46 @@
+# https://hubris.pw/models/deepseek/deepseek-chat
+model: deepseek/deepseek-chat
+label:
+  en_US: DeepSeek V3
+model_type: llm
+features:
+  - tool-call
+  - multi-tool-call
+  - stream-tool-call
+model_properties:
+  mode: chat
+  context_size: 163840
+parameter_rules:
+  - name: max_tokens
+    use_template: max_tokens
+    default: 4096
+    min: 1
+    max: 65536
+  - name: temperature
+    use_template: temperature
+  - name: top_p
+    use_template: top_p
+  - name: frequency_penalty
+    use_template: frequency_penalty
+  - name: presence_penalty
+    use_template: presence_penalty
+  - name: response_format
+    label:
+      en_US: Response Format
+      zh_Hans: 回复格式
+    type: string
+    help:
+      en_US: specifying the format that the model must output
+      zh_Hans: 指定模型必须输出的格式
+    required: false
+    options:
+      - text
+      - json_object
+      - json_schema
+  - name: json_schema
+    use_template: json_schema
+pricing:
+  input: "40.44"
+  output: "112.46"
+  unit: "0.000001"
+  currency: RUB
