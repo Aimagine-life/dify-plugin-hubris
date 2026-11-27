@@ -1,4 +1,4 @@
-# https://hubris.pw/models/qwen/qwen3.8-max-0902
+# https://hubris.pro/models/qwen/qwen3.8-max-0902
 model: qwen/qwen3.8-max-0902
 label:
   en_US: Qwen3.8 Max (0902)

@@ -1,4 +1,4 @@
-# https://hubris.pw/models/anthropic/claude-fable-5.1
+# https://hubris.pro/models/anthropic/claude-fable-5.1
 model: anthropic/claude-fable-5.1
 label:
   en_US: Claude Fable 5.1

@@ -114,7 +114,7 @@ class HubrisLargeLanguageModel(OAICompatLargeLanguageModel):
         the 'reasoning' parameter block based on individual reasoning-related
         parameters, which are removed from the dictionary.
 
-        https://hubris.pw/docs
+        https://hubris.pro/docs
         ```date: 2026-08-14
         {
           "model": "your-model",

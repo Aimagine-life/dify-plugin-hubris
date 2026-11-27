@@ -1,4 +1,4 @@
-# https://hubris.pw/models/deepseek/deepseek-v4-pro
+# https://hubris.pro/models/deepseek/deepseek-v4-pro
 model: deepseek/deepseek-v4-pro
 label:
   en_US: DeepSeek V4 Pro 0423

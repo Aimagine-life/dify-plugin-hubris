@@ -1,4 +1,4 @@
-# https://hubris.pw/models/anthropic/claude-opus-4.8
+# https://hubris.pro/models/anthropic/claude-opus-4.8
 model: anthropic/claude-opus-4.8
 label:
   en_US: Claude Opus 4.8

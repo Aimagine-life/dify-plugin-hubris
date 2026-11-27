@@ -1,4 +1,4 @@
-# https://hubris.pw/models/deepseek/deepseek-chat
+# https://hubris.pro/models/deepseek/deepseek-chat
 model: deepseek/deepseek-chat
 label:
   en_US: DeepSeek V3

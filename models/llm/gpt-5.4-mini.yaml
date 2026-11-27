@@ -1,4 +1,4 @@
-# https://hubris.pw/models/openai/gpt-5.4-mini
+# https://hubris.pro/models/openai/gpt-5.4-mini
 model: openai/gpt-5.4-mini
 label:
   en_US: GPT-5.4 Mini

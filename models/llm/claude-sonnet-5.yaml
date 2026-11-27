@@ -1,4 +1,4 @@
-# https://hubris.pw/models/anthropic/claude-sonnet-5
+# https://hubris.pro/models/anthropic/claude-sonnet-5
 model: anthropic/claude-sonnet-5
 label:
   en_US: Claude Sonnet 5

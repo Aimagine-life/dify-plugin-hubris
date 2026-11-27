@@ -10,10 +10,10 @@ extra:
     provider_source: provider/hubris.py
 help:
   title:
-    en_US: Get your API key from hubris.pw
-    zh_Hans: 从 hubris.pw 获取 API Key
+    en_US: Get your API key from hubris.pro
+    zh_Hans: 从 hubris.pro 获取 API Key
   url:
-    en_US: https://hubris.pw/keys
+    en_US: https://hubris.pro/keys
 icon_large:
   en_US: hubris.svg
 icon_small:
@@ -37,8 +37,8 @@ model_credential_schema:
       en_US: API Base URL
       zh_Hans: API Base URL
     placeholder:
-      en_US: Base URL, default https://api.hubris.pw/v1
-      zh_Hans: Base URL，默认 https://api.hubris.pw/v1
+      en_US: Base URL, default https://api.hubris.pro/v1
+      zh_Hans: Base URL，默认 https://api.hubris.pro/v1
     required: false
     type: text-input
     variable: endpoint_url
@@ -169,8 +169,8 @@ provider_credential_schema:
       en_US: API Base URL
       zh_Hans: API Base URL
     placeholder:
-      en_US: Base URL, default https://api.hubris.pw/v1
-      zh_Hans: Base URL，默认 https://api.hubris.pw/v1
+      en_US: Base URL, default https://api.hubris.pro/v1
+      zh_Hans: Base URL，默认 https://api.hubris.pro/v1
     required: false
     type: text-input
     variable: endpoint_url

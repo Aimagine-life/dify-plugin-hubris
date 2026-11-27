@@ -1,4 +1,4 @@
-# https://hubris.pw/models/anthropic/claude-haiku-4.5
+# https://hubris.pro/models/anthropic/claude-haiku-4.5
 model: anthropic/claude-haiku-4.5
 label:
   en_US: Claude Haiku 4.5

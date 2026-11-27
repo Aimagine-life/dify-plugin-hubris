@@ -1,4 +1,4 @@
-DEFAULT_ENDPOINT_URL = "https://api.hubris.pw/v1"
+DEFAULT_ENDPOINT_URL = "https://api.hubris.pro/v1"
 
 
 def normalize_endpoint_url(credentials: dict) -> str:

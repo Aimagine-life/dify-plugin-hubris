@@ -1,4 +1,4 @@
-# https://hubris.pw/models/qwen/qwen3.6-plus
+# https://hubris.pro/models/qwen/qwen3.6-plus
 model: qwen/qwen3.6-plus
 label:
   en_US: Qwen3.6 Plus

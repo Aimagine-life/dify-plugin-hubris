@@ -1,4 +1,4 @@
-# https://hubris.pw/models/anthropic/claude-sonnet-4.6
+# https://hubris.pro/models/anthropic/claude-sonnet-4.6
 model: anthropic/claude-sonnet-4.6
 label:
   en_US: Claude Sonnet 4.6

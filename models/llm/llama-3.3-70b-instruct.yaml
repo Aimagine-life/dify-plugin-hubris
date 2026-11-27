@@ -1,4 +1,4 @@
-# https://hubris.pw/models/meta-llama/llama-3.3-70b-instruct
+# https://hubris.pro/models/meta-llama/llama-3.3-70b-instruct
 model: meta-llama/llama-3.3-70b-instruct
 label:
   en_US: Llama 3.3 70B Instruct

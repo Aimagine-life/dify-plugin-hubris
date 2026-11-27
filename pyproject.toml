@@ -1,6 +1,6 @@
 [project]
 name = "dify-plugin-hubris"
-version = "0.0.1"
+version = "0.0.2"
 description = "Dify model provider plugin for Hubris, an OpenAI-compatible LLM gateway billed in rubles"
 readme = "README.md"
 requires-python = ">=3.12"

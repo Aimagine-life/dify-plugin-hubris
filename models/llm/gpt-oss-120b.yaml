@@ -1,4 +1,4 @@
-# https://hubris.pw/models/openai/gpt-oss-120b
+# https://hubris.pro/models/openai/gpt-oss-120b
 model: openai/gpt-oss-120b
 label:
   en_US: gpt-oss-120b

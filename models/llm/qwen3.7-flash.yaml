@@ -1,4 +1,4 @@
-# https://hubris.pw/models/qwen/qwen3.7-flash
+# https://hubris.pro/models/qwen/qwen3.7-flash
 model: qwen/qwen3.7-flash
 label:
   en_US: Qwen3.7 Flash

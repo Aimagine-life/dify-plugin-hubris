@@ -1,4 +1,4 @@
-# https://hubris.pw/models/google/gemini-3.7-flash
+# https://hubris.pro/models/google/gemini-3.7-flash
 model: google/gemini-3.7-flash
 label:
   en_US: Gemini 3.7 Flash
