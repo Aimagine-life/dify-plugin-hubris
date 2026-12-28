@@ -24,5 +24,5 @@ This plugin adds Hubris as a **Model Provider** in Dify:
 
 - Source: https://github.com/Aimagine-life/dify-plugin-hubris
 - Issues: https://github.com/Aimagine-life/dify-plugin-hubris/issues
-- Contact: support@hubris.pw
+- Contact: support@hubris.pro
 - Docs: https://hubris.pro/docs/integrations/dify

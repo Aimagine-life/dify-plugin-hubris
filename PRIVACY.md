@@ -8,4 +8,4 @@ This plugin is a thin client for the Hubris API (https://api.hubris.pro). It doe
 
 **Credentials.** Your API key is stored by Dify's credential storage; the plugin only reads it at request time and never logs it.
 
-**Contact.** support@hubris.pw
+**Contact.** support@hubris.pro

@@ -1,4 +1,4 @@
-version: 0.0.2
+version: 0.0.3
 type: plugin
 author: aimagine-life
 name: hubris
@@ -17,7 +17,7 @@ plugins:
   models:
     - provider/hubris.yaml
 meta:
-  version: 0.0.2
+  version: 0.0.3
   arch:
     - amd64
     - arm64
@@ -28,6 +28,6 @@ meta:
 created_at: 2026-09-05T23:50:22Z
 privacy: PRIVACY.md
 repo: https://github.com/Aimagine-life/dify-plugin-hubris
-contact: support@hubris.pw
+contact: support@hubris.pro
 tags:
   - other
